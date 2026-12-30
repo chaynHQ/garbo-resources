@@ -60,6 +60,7 @@ article ol>li{margin-bottom:1.25rem}
 <footer>Originally published by Garbo, now looked after by <a href="https://www.chayn.co">Chayn</a>. <a href="{{ '/privacy/' | relative_url }}">Privacy</a></footer>
 <script>
 var quizzes={"abusive-relationship-quiz": "abusive-relationship", "emotional-abuse-quiz": "emotional-abuse", "financial-abuse-quiz": "financial-abuse", "gaslighting-quiz": "gaslighting", "love-language-quiz": "love-languages", "red-flags-quiz": "relationship-red-flags", "relationship-quiz": "healthy-relationship", "should-we-break-up-quiz": "should-we-break-up", "toxic-relationship-quiz": "toxic-relationship", "trauma-bonding-quiz": "trauma-bonding", "k71Xrowl": "dating-red-flags", "sYC3JQhc": "relationship-anxiety"};
+document.querySelectorAll('article a[href*="garbo.io/quizzes"]').forEach(function(a){if(/^\/quizzes\/?$/.test(a.pathname)){a.href='{{ "/quizzes/" | relative_url }}';a.removeAttribute('target');}});
 var qbase='{{ "/quizzes/" | relative_url }}';
 document.querySelectorAll('article a[href*="garbo.io/quizzes/"],article a[href*="typeform.com/to/"]').forEach(function(a){var k=a.pathname.replace(/\/$/,'').split('/').pop(),q=quizzes[k];if(q){a.href=qbase+q+'/';a.removeAttribute('target');}});
 document.querySelectorAll('article a[href*="app.garbo.io"],article a[href*="BKG9YT79"]').forEach(function(a){a.replaceWith.apply(a,a.childNodes)});
