@@ -40,14 +40,15 @@ article{overflow-wrap:anywhere}article table,article pre{display:block;overflow-
 .meta{font-size:14px;color:#666}.note{background:#FFF4E3;font-size:15px;padding:.7rem 1rem;border-radius:12px}
 footer{margin-top:3rem;padding-top:1rem;padding-bottom:2rem;font-size:14px}
 @media(max-width:600px){h1{font-size:28px}article h1{font-size:26px}article{padding:8px 18px 20px}}
-.quizlink{margin-left:auto;margin-right:1rem;text-decoration:none;font-weight:600}
+.quizlink{margin-left:1.25rem;margin-right:auto;text-decoration:none;font-weight:600}
 .home,.exit,.quizlink{white-space:nowrap}
-@media(max-width:420px){header{font-size:15px}.home img{width:2rem;height:2rem}.home{gap:.4rem}.exit{font-size:14px}.quizlink{margin-right:.75rem}}
+@media(max-width:420px){header{font-size:15px}.home img{width:2rem;height:2rem}.home{gap:.4rem}.exit{font-size:14px}.quizlink{margin-left:.75rem}}
+.pdf{display:inline-block;background:#FFBFA4;border-radius:100px;padding:.5rem 1.25rem;font-weight:600;text-decoration:none;color:#210830}
 .pts{color:#6b6272;font-size:.9em}
 .rule{font-weight:600}
 article ol>li{margin-bottom:1.25rem}
 .result{margin:1.5rem 0}
-@media print{header,footer{display:none}.result,article ol>li{break-inside:avoid}}
+@media print{header,footer,.pdfrow{display:none}body{background:#fff}article{box-shadow:none;border:0;padding:0;margin:0;background:#fff}.result,article ol>li{break-inside:avoid}}
 </style>
 </head>
 <body>
