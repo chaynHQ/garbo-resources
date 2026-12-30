@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<h1>Safety resources from Garbo</h1>
+<p>{{ site.description }}</p>
+<p><label for="q">Search titles</label><br><input id="q" type="search"></p>
+{% assign groups = site.articles | group_by: "category" | sort: "name" %}
+{% for g in groups %}<section><h2>{{ g.name }}</h2><ul>
+{% assign items = g.items | sort: "date" | reverse %}{% for a in items %}<li><a href="{{ a.url | relative_url }}">{{ a.title | escape }}</a></li>
+{% endfor %}</ul></section>{% endfor %}
+<script>
+document.getElementById('q').addEventListener('input',function(){var v=this.value.toLowerCase();
+document.querySelectorAll('section').forEach(function(s){var n=0;s.querySelectorAll('li').forEach(function(l){var m=l.textContent.toLowerCase().indexOf(v)>-1;l.hidden=!m;if(m)n++});s.hidden=!n});});
+</script>

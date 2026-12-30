@@ -1,0 +1,10 @@
+title: Garbo resources
+description: Online and offline safety resources originally created by Garbo, now cared for by Chayn. Archived, so some details may be out of date.
+collections:
+  articles:
+    output: true
+    permalink: /articles/:name/
+defaults:
+  - scope: {path: "", type: articles}
+    values: {layout: article}
+exclude: [README.md]
