@@ -1,3 +1,16 @@
-All resources Quick exit
-{{ content }}
-Originally published by Garbo, now looked after by Chayn. Privacy
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header><a href="{{ '/' | relative_url }}">All resources</a>
+<a class="exit" href="https://www.google.com" rel="noreferrer" onclick="location.replace(this.href);return false;">Quick exit</a></header>
+<main>{{ content }}</main>
+<footer>Originally published by Garbo, now looked after by <a href="https://www.chayn.co">Chayn</a>. <a href="{{ '/privacy/' | relative_url }}">Privacy</a></footer>
+</body>
+</html>
