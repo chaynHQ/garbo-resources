@@ -1,5 +1,7 @@
---- layout: default ---
-{{ page.title | escape }}
-{{ page.category }} Â· {{ page.author }} Â· {{ page.date | date: "%-d %B %Y" }}
-Archived content. It is not being updated and some details may be out of date.
+---
+layout: default
+---
+<h1>{{ page.title | escape }}</h1>
+<p class="meta">{{ page.category }} · {{ page.author }} · {{ page.date | date: "%-d %B %Y" }}</p>
+<p class="note">Archived content. It is not being updated and some details may be out of date.</p>
 {{ content }}
